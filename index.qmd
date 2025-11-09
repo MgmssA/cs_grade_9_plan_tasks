@@ -1,0 +1,54 @@
+{{< include _includes/_front_matter.qmd >}}
+{{< include _includes/_init_fontawesome.qmd >}} 
+{{< include _includes/_katex_macros.qmd >}} 
+{{< include _includes/_r_themes.qmd >}}
+
+## Stufe I
+
+###
+
+Was ist HTML?
+
+###
+
+Was ist CSS?
+
+###
+
+Was it Javascript?
+
+## Stufe II
+
+###
+
+Was ist ein grundlegender Unterschied zwischen HTML, CSS, und Javascript?
+
+###
+
+Warum gibt es Quellcodemanagementsysteme?
+
+## Stufe III
+
+###
+
+Was stellst Du Dir unter der Aussage "Trennung von Inhalt und Aussehen" vor im Zusammenhang mit Dokumenten wie Bücher, wissenschaftliche Artikel, Zeitschriften einerseits, und Word, Adobe Indesign, oder Webseiten andererseits? 
+
+###
+
+Beschreibe mit Deinen eigenen Worten warum es Programmierbibliotheken gibt?
+
+## Aufgaben zur Einrichtung des Quellcodemanagements
+
+###
+
+Richte Deine Schulemail ein
+
+###
+
+Richte ein GitHub Konto ein
+     
+###
+
+Akzeptiere die Einladung zur Mitarbeit innerhalb unserer Schulorganisation bei GitHub.
+
+Für die oben genannten Punkte, werdet ihr adäquate Anleitungen bekommen. Das Einrichten des Quellcodemanagementsystems sollten wir in den ersten drei Wochen des ersten Halbjahres abschliessen, selbst wenn wir die Englandfahrt dazurechnen.

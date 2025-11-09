@@ -1,0 +1,15 @@
+{
+  "hash": "98bfc8a5c2eeaf4b96fa2b94743d159a",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: |\n    <p>![](style/mgmss_symbol_color.png){width=40px}</p>\n    Plan für Informatik in Stufe 9\nsubtitle: 'Was haben wir in Stufe 9 vor?<br><small>Aufgaben</small>'\ndate: 2025-11-09\ndate-modified: 2025-11-09\nauthor: Călin Aurel Drăgan\nabstract: 'Hier bekommst Du einige Aufgaben zum Text **Plan für die Informatik in Stufe 9**.'\n# bibliography: references.bib\nformat: \n    csdoc-html:\n        css: style/_style.css\n        include-in-header: _includes/_in_header.html\n        # include-after-body: _includes/_after_body.html\n        embed-resources: false\n        self-contained-math: false\n# filters:\n#   - highlight-text\n---\n\n<!-- Initialize Fontawesome with any icon {{< fa thumbs-up >}} -->\n\n<!-- Groundwork -->\n$$\n\\gdef\\sub#1{_{\\mathrm{#1}}}\n\\gdef\\unit#1{\\mathrm{#1}}\n$$\n<!-- Physical units -->\n$$\n\\gdef\\celsius{\\unit{°C}}\n\\gdef\\joule{\\unit{J}}\n\\gdef\\kelvin{\\unit{K}}\n\\gdef\\kilogram{\\unit{kg}}\n\\gdef\\liter{\\unit{L}}\n\\gdef\\milliliter{\\unit{mL}}\n\\gdef\\meter{\\unit{m}}\n\\gdef\\mole{\\unit{mol}}\n\\gdef\\newton{\\unit{N}}\n\\gdef\\pascal{\\unit{Pa}}\n$$\n<!-- Exponentiated units -->\n$$\n\\gdef\\squaremeter{\\meter^2}\n\\gdef\\cubicmeter{\\meter^3}\n$$\n<!-- Combined physical units -->\n$$\n\\gdef\\newtonperkilogram{\\frac{\\newton}{\\kilogram}}\n\\gdef\\joulepermole{\\frac{\\joule}{\\mole}}\n\\gdef\\jouleperkilogram{\\frac{\\joule}{\\kilogram}}\n\\gdef\\jouleperkelvin{\\frac{\\joule}{\\kelvin}}\n\\gdef\\jouleperkilogramperkelvin{\\frac{\\joule}{\\kilogram\\,\\kelvin}}\n\\gdef\\joulepermoleperkelvin{\\frac{\\joule}{\\mole\\,\\kelvin}}\n$$\n\n\n::: {.cell}\n\n:::\n\n\n\n## Stufe I\n\n###\n\nWas ist HTML?\n\n###\n\nWas ist CSS?\n\n###\n\nWas it Javascript?\n\n## Stufe II\n\n###\n\nWas ist ein grundlegender Unterschied zwischen HTML, CSS, und Javascript?\n\n###\n\nWarum gibt es Quellcodemanagementsysteme?\n\n## Stufe III\n\n###\n\nWas stellst Du Dir unter der Aussage \"Trennung von Inhalt und Aussehen\" vor im Zusammenhang mit Dokumenten wie Bücher, wissenschaftliche Artikel, Zeitschriften einerseits, und Word, Adobe Indesign, oder Webseiten andererseits? \n\n###\n\nBeschreibe mit Deinen eigenen Worten warum es Programmierbibliotheken gibt?\n\n## Aufgaben zur Einrichtung des Quellcodemanagements\n\n###\n\nRichte Deine Schulemail ein\n\n###\n\nRichte ein GitHub Konto ein\n     \n###\n\nAkzeptiere die Einladung zur Mitarbeit innerhalb unserer Schulorganisation bei GitHub.\n\nFür die oben genannten Punkte, werdet ihr adäquate Anleitungen bekommen. Das Einrichten des Quellcodemanagementsystems sollten wir in den ersten drei Wochen des ersten Halbjahres abschliessen, selbst wenn wir die Englandfahrt dazurechnen.",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
