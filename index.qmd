@@ -36,19 +36,3 @@ Was stellst Du Dir unter der Aussage "Trennung von Inhalt und Aussehen" vor im Z
 ###
 
 Beschreibe mit Deinen eigenen Worten warum es Programmierbibliotheken gibt?
-
-## Aufgaben zur Einrichtung des Quellcodemanagements
-
-###
-
-Richte Deine Schulemail ein
-
-###
-
-Richte ein GitHub Konto ein
-     
-###
-
-Akzeptiere die Einladung zur Mitarbeit innerhalb unserer Schulorganisation bei GitHub.
-
-Für die oben genannten Punkte, werdet ihr adäquate Anleitungen bekommen. Das Einrichten des Quellcodemanagementsystems sollten wir in den ersten drei Wochen des ersten Halbjahres abschliessen, selbst wenn wir die Englandfahrt dazurechnen.

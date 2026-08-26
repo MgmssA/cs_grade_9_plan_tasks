@@ -4,7 +4,7 @@ title: |
     Plan für Informatik in Stufe 9
 subtitle: 'Was haben wir in Stufe 9 vor?<br><small>Aufgaben</small>'
 date: 2025-11-09
-date-modified: 2025-11-09
+date-modified: 2026-08-26
 author: Călin Aurel Drăgan
 abstract: 'Hier bekommst Du einige Aufgaben zum Text **Plan für die Informatik in Stufe 9**.'
 # bibliography: references.bib
